@@ -3,6 +3,7 @@ import { Container } from './Components/Container'
 import { Main } from './Components/Main'
 import { SearchInput } from './Components/SearchInput'
 import { Typography } from './Components/Typography'
+import Card from './Components/Card'
 function App() {
   return (
     <>
@@ -24,6 +25,15 @@ function App() {
               Veja como estão suas finanças hoje.
             </Typography>
           </div>
+
+          <Card>
+            <Card.Header>
+              Orçamento diário disponível:
+            </Card.Header>
+            <Card.Body>
+              R$200
+            </Card.Body>
+          </Card>
         </Main>
       </Container>
     </>
