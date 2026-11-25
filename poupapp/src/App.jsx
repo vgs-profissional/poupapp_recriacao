@@ -34,6 +34,30 @@ function App() {
               R$200
             </Card.Body>
           </Card>
+          <Card>
+            <Card.Header>
+              Progresso da meta financeira
+            </Card.Header>
+            <Card.Body>
+              R$200
+            </Card.Body>
+          </Card>
+          <Card>
+            <Card.Header>
+              Movimentação financeira
+            </Card.Header>
+            <Card.Body>
+              R$200
+            </Card.Body>
+          </Card>
+          <Card>
+            <Card.Header>
+              Minhas contas 
+            </Card.Header>
+            <Card.Body>
+              R$200
+            </Card.Body>
+          </Card>
         </Main>
       </Container>
     </>
