@@ -15,4 +15,6 @@
     text-align: center;
     align-content: center;
     min-width: 6%;
+
+    transition: width 0.3s ease;
 }
