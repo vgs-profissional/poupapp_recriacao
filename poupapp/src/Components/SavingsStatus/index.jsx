@@ -1,12 +1,12 @@
 import { IconSavings } from "../Icons"
-import styles from './savingsstatus.module.css'
+import { ProgressBar } from "../ProgressBar"
+import style from './savingsstatus.module.css'
 
 export const SavingsStatus = ({ percent }) => {
     return (
-        <div className={styles.container}>
+        <div className={style.container}>
             <p><IconSavings /> Economizar</p>
-            {/* <label htmlFor="savingPercent"></label>
-            <meter id="savingPercent" value={percent}>40%</meter> */}
+            <ProgressBar percent={percent} />
         </div>
     )
 }
