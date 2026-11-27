@@ -7,6 +7,7 @@ import { DailyBudget } from './Components/DailyBudget'
 import { SavingsStatus } from './Components/SavingsStatus'
 import Card from './Components/Card'
 import style from './app.module.css'
+import { TransactionsList } from './Components/TransactionsList'
 function App() {
   return (
     <>
@@ -51,7 +52,7 @@ function App() {
                   Movimentação financeira
                 </Card.Header>
                 <Card.Body>
-                  R$200
+                  <TransactionsList />
                 </Card.Body>
               </Card>
               <Card>
