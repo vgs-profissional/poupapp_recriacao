@@ -1,0 +1,13 @@
+.container {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    min-width: 894px;
+}
+
+.grid {
+    display: grid;
+    align-items: stretch;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+}
