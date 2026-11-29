@@ -1,6 +1,6 @@
 import { AddTransaction } from "../AddTransaction"
 import { IconCurrency } from "../Icons"
-import { Transactions } from "../Transactions"
+import { TransactionItem } from "../TransactionItem"
 import style from './transactionList.module.css'
 
 export const TransactionsList = () => {
@@ -15,12 +15,18 @@ export const TransactionsList = () => {
         { "description": "Magazine Luiza", "value": -300, "date": "2024-10-05T00:00:00-03:00" }
 
     ]
+    let isHidden = true
+
     return (
-        <ul>
+        <ul className={style.list}>
             {items.map((transactionItem, index) => {
+                // Meu jeito:
+                isHidden = (index + 1 == items.length) ? true : false;
+
                 return (
-                    <li key={index}>
-                        <Transactions item={transactionItem} />
+                    <li key={index} >
+                        <TransactionItem item={transactionItem} />
+                        <hr hidden={isHidden} key={index} className={style.hr} />
                     </li>
                 )
             })}
