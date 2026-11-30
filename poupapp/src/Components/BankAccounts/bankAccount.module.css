@@ -1,0 +1,25 @@
+.list {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+}
+
+.list li {
+    border-bottom: 2px solid var(--neutral-header);
+}
+
+.list li:last-of-type {
+    border: none;
+    margin: 0;
+    padding: 0;
+}
+
+.actions {
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    flex: 1;
+}
