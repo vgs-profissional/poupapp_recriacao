@@ -8,6 +8,7 @@ import { SavingsStatus } from './Components/SavingsStatus'
 import Card from './Components/Card'
 import style from './app.module.css'
 import { TransactionsList } from './Components/TransactionsList'
+import { BankAccounts } from './Components/BankAccounts'
 function App() {
   return (
     <>
@@ -60,11 +61,7 @@ function App() {
                   Minhas contas
                 </Card.Header>
                 <Card.Body>
-                  <p>R$200</p>
-                  <p>R$200</p>
-                  <p>R$200</p>
-                  <p>R$200</p>
-                  <p>R$200</p>
+                  <BankAccounts />
                 </Card.Body>
               </Card>
             </section>

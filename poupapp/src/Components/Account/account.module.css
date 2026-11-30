@@ -1,0 +1,37 @@
+.container {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 16px;
+}
+
+/* .account {
+    border-bottom: 1px solid var(--neutral-header);
+    width: 100%;
+} */
+
+.account p {
+    padding: 13px 0;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.saldo {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding: 0 35px 0 0;
+}
+
+.saldo p:first-child {
+    font-weight: bold;
+}
+
+.container p {
+    color: var(--neutral-text);
+    margin: 0;
+    font-size: 15px;
+}

@@ -18,23 +18,25 @@ export const TransactionsList = () => {
     let isHidden = true
 
     return (
-        <ul className={style.list}>
-            {items.map((transactionItem, index) => {
-                // Meu jeito:
-                isHidden = (index + 1 == items.length) ? true : false;
+        <>
+            <ul className={style.list}>
+                {items.map((transactionItem, index) => {
+                    // Meu jeito:
+                    isHidden = (index + 1 == items.length) ? true : false;
 
-                return (
-                    <li key={index} >
-                        <TransactionItem item={transactionItem} />
-                        <hr hidden={isHidden} key={index} className={style.hr} />
-                    </li>
-                )
-            })}
+                    return (
+                        <li key={index} >
+                            <TransactionItem item={transactionItem} />
+                            <hr hidden={isHidden} key={index} className={style.hr} />
+                        </li>
+                    )
+                })}
+            </ul>
             <div className={style.actions}>
                 <Button>
                     <IconCurrency /> Adicionar transação
                 </Button>
             </div>
-        </ul>
+        </>
     )
 }
