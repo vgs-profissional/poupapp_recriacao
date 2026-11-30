@@ -1,4 +1,4 @@
-import { AddTransaction } from "../AddTransaction"
+import { Button } from "../Button"
 import { IconCurrency } from "../Icons"
 import { TransactionItem } from "../TransactionItem"
 import style from './transactionList.module.css'
@@ -30,9 +30,11 @@ export const TransactionsList = () => {
                     </li>
                 )
             })}
-            <AddTransaction>
-                <IconCurrency /> Adicionar transação
-            </AddTransaction>
+            <div className={style.actions}>
+                <Button>
+                    <IconCurrency /> Adicionar transação
+                </Button>
+            </div>
         </ul>
     )
 }

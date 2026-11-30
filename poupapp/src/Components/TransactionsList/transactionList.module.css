@@ -29,3 +29,8 @@
     border-color: var(--neutral-header);
     background-color: var(--neutral-header);
 }
+
+.actions {
+    display: flex;
+    justify-content: center;
+}
